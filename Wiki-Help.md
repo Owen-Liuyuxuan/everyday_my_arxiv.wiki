@@ -9,7 +9,7 @@ Before setting up automation, you need to create the initial wiki manually:
 1. Go to your GitHub repository
 2. Click on the "Wiki" tab
 3. Click "Create the first page"
-4. Add some initial content (you can update this later)
+4. Add some initial content (will be overwritten by automation later)
 5. Click "Save Page"
 
 This creates the basic wiki structure that GitHub Actions can later modify.
