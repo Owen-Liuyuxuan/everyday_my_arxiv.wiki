@@ -1,1 +1,7 @@
-Welcome to the everyday_my_arxiv wiki!
+# Arxiv Reports
+
+## Latest Report
+* [Report 2025-08-18](Arxiv-Report-2025-08-18)
+
+## All Reports
+See the [Reports Index](Arxiv-Reports-Index) for a list of all available reports.
