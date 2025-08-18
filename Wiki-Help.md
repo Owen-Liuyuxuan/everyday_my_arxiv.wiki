@@ -16,12 +16,14 @@ This creates the basic wiki structure that GitHub Actions can later modify.
 
 ## 2. Configure GitHub Actions to Update Wiki Pages
 
-## 4. Create a Personal Access Token (PAT) with `repo` permissions:
+By updating to the latest master (08/18)
+
+## 3. Create a Personal Access Token (PAT) with `repo` permissions:
    - Go to GitHub Settings → Developer settings → Personal access tokens
    - Generate a new token with repo scope
    - Add this token to your repository secrets as `PERSONAL_TOKEN`
 
-## 5. Customize the Wiki Sidebar
+## 4. Customize the Wiki Sidebar
 
 To create a custom sidebar with navigation links:
 
