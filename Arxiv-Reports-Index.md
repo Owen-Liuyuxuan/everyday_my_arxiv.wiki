@@ -75,3 +75,4 @@ This page contains links to all Arxiv paper reports.
 - [Report 2025-11-18](Arxiv-Report-2025-11-18)
 - [Report 2025-11-19](Arxiv-Report-2025-11-19)
 - [Report 2025-11-19](Arxiv-Report-2025-11-19)
+- [Report 2025-11-20](Arxiv-Report-2025-11-20)
