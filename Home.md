@@ -1,7 +1,7 @@
 # Arxiv Reports
 
 ## Latest Report
-* [Report 2025-12-09](Arxiv-Report-2025-12-09)
+* [Report 2025-12-10](Arxiv-Report-2025-12-10)
 
 ## All Reports
 See the [Reports Index](Arxiv-Reports-Index) for a list of all available reports.
