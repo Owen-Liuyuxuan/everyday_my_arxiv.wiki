@@ -101,3 +101,4 @@ This page contains links to all Arxiv paper reports.
 - [Report 2025-12-19](Arxiv-Report-2025-12-19)
 - [Report 2025-12-22](Arxiv-Report-2025-12-22)
 - [Report 2025-12-22](Arxiv-Report-2025-12-22)
+- [Report 2025-12-23](Arxiv-Report-2025-12-23)
