@@ -113,3 +113,4 @@ This page contains links to all Arxiv paper reports.
 - [Report 2026-01-05](Arxiv-Report-2026-01-05)
 - [Report 2026-01-06](Arxiv-Report-2026-01-06)
 - [Report 2026-01-07](Arxiv-Report-2026-01-07)
+- [Report 2026-01-08](Arxiv-Report-2026-01-08)
