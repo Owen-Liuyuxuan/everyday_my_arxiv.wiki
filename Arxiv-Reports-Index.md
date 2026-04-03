@@ -180,3 +180,4 @@ This page contains links to all Arxiv paper reports.
 - [Report 2026-03-31](Arxiv-Report-2026-03-31)
 - [Report 2026-04-01](Arxiv-Report-2026-04-01)
 - [Report 2026-04-02](Arxiv-Report-2026-04-02)
+- [Report 2026-04-03](Arxiv-Report-2026-04-03)
