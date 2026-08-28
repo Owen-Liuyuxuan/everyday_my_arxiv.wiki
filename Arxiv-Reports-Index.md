@@ -292,3 +292,4 @@ This page contains links to all Arxiv paper reports.
 - [Report 2026-08-25](Arxiv-Report-2026-08-25)
 - [Report 2026-08-26](Arxiv-Report-2026-08-26)
 - [Report 2026-08-27](Arxiv-Report-2026-08-27)
+- [Report 2026-08-28](Arxiv-Report-2026-08-28)
