@@ -305,3 +305,4 @@ This page contains links to all Arxiv paper reports.
 - [Report 2026-09-15](Arxiv-Report-2026-09-15)
 - [Report 2026-09-16](Arxiv-Report-2026-09-16)
 - [Report 2026-09-17](Arxiv-Report-2026-09-17)
+- [Report 2026-09-21](Arxiv-Report-2026-09-21)
